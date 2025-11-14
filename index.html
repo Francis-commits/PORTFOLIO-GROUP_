@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Portfolio</title>
+    <link rel="stylesheet" href="style.css">  <!-- Link to the CSS file -->
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to our Group Portfolio</h1> 
+        
+       
+            <div class="group-pictures">
+                <!-- Replace with actual group pictures -->
+                <img src="group_pic.jpg">
+             <div class="about-group">
+            <h2>GROUP#2</h2>
+            </div>
+            <p>A group of friends who learn and work together. Each one of us has our own personalities, and ideas, and we love combining them to make our project better. We know things can get challenging sometimes, but with teamwork, patience, and a lot of laughs, we make every task easier and more meaningful. For us, helping and supporting each other is what makes our group strong. Explore our individual portfolios below to know more about each member!</p>
+        </div>
+        
+        <h2>Meet the Members</h2>
+        
+        <div class="members-grid">
+            <!-- Member 1 -->
+            <div class="member-card">
+                <button class="member-button" onclick="togglePortfolio('member1')">Member 1</button>
+                <div id="member1" class="member-portfolio"> 
+                    <img src="LOMIBAO.jpg" class="profile-image">
+                    <h3>BABYLYN F. LOMIBAO</h3>
+                    <div class="about-me">
+                        <h4>About Me</h4>
+                        <h5>REPORTER/LEADER<h5>
+                        <p>I am a BSIT student who loves exploring new things and improving my skills in technology. During my free time, I enjoy watching and eating foods. I am friendly, approachable, and always open to learning and growing from new experiences.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/1G8V3nbzHX" class="facebook-link" target="_blank">Visit Facebook</a>
+                </div>
+            </div>
+            
+            <!-- Member 2 -->
+            <div class="member-card">
+                <button class="member-button" onclick="togglePortfolio('member2')"> Member 2 </button>
+                <div id="member2" class="member-portfolio">
+                    <img src="ASHLEYJ.jpeg"class="profile-image">
+                    <h3>ASHLEY JANE B. CASANOVA</h3>
+                    <div class="about-me">
+                        <h4>About Me</h4>
+                        <h5>REPORTER<h5>
+                        <p> I try my best to be a positive and friendly person, both at school and online. I love to play a piano. It's my go-to stress reliever. I'm also the friend who's always listening and giving a advice when you need me, even when I'm super busy myself. Family is a huge priority for me. when  I'm boring i go to Shopee app to finds, trendy outfits, or just random cool gadgets and my favorite is the beauty products..</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/177FsiEnEP/" class="facebook-link" target="_blank">Visit Facebook</a>
+                </div>
+            </div>
+            
+            <!-- Member 3 -->
+            <div class="member-card">
+                <button class="member-button" onclick="togglePortfolio('member3')">Member 3 </button>
+                <div id="member3" class="member-portfolio">
+                    <img src="HARDEY.jpg" class="profile-image">
+                    <h3>HARDEY E. ESPIRITU</h3>
+                    <div class="about-me">
+                        <h4>About Me</h4>
+                        <h5>REPORTER<h5>
+                        <p>I love playing basketball and cooking all kinds of dishes. I also enjoy playing games like Mobile Legends, Scatter, and Clash of Clans. Plus, I love going on long rides..</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/19xAYiUNPT/" class="facebook-link" target="_blank">Visit Facebook</a>
+                </div>
+            </div>
+            
+            <!-- Member 4 -->
+            <div class="member-card">
+                <button class="member-button" onclick="togglePortfolio('member4')">Member 4 </button>
+                <div id="member4" class="member-portfolio">
+                    <img src="NICKA.jpg" class="profile-image">
+                    <h3>JESANEILL C. MADRIDANO</h3>
+                    <div class="about-me">
+                        <h4>About Me</h4>
+                        <h5>REPORTER<h5>
+                        <p>I love cooking Filipino dishes like adobo and sinigang. In my free time, I also enjoy cleaning the house and organizing things. When I have time, I watch anime and play online games with my friends. Food is one of my favorite things, and I love trying out new recipes. Overall, my hobbies are focused on cooking, cleaning, and playing games..</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/1CqCF1FmpX/" class="facebook-link" target="_blank">Visit Facebook</a>
+                </div>
+            </div>
+            
+            <!-- Member 5 -->
+            <div class="member-card">
+                <button class="member-button" onclick="togglePortfolio('member5')">Member 5</button>
+                <div id="member5" class="member-portfolio">
+                    <<img src="JP.jpg" class="profile-image">
+                    <h3>JOHN PAUL S. BACERRA</h3>
+                    <div class="about-me">
+                        <h4>About Me</h4>
+                        <h5>REPORTER<h5>
+                        <p>I like foods like fried chicken, fries, and Korean Foods. I love going for a walk with my friends and when im alone in sunrise and sunset. I act introvert when i don't know the person but when i know them like my friends i become a extrovert to them,I like fps games cause me and friends are having a good time playing fps game.</p>
+                    </div>
+                    <a href="https://www.facebook.com/share/1FBgeJbAAd/" class="facebook-link" target="_blank">Visit Facebook</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function togglePortfolio(memberId) {
+            const portfolio = document.getElementById(memberId);
+            if (portfolio.style.display === 'block') {
+                portfolio.style.display = 'none';
+            } else {
+                portfolio.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
